@@ -1,8 +1,10 @@
 # GATES repository policy.
 # Allows the release workflows to open pull requests that update Homebrew formulae.
-callers:
-  - repository_id: "1447542072"
-    repository_name: reco
+version: v1alpha1
+policy:
+  - claims:
+      repository_id: "1447542072"
+      repository: tmknom/reco
     permissions:
       contents: write
       pull_requests: write
