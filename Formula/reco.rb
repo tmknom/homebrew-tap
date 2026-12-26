@@ -9,23 +9,23 @@ class Reco < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/tmknom/reco/releases/download/v0.4.4/reco_0.4.4_darwin_amd64"
-      sha256 "d00ec339ed475cb246b5373cb15a00386dc54abf70afb0311cb217117347790b"
+      url "https://github.com/tmknom/reco/releases/download/v0.4.5/reco_0.4.5_darwin_amd64"
+      sha256 "e91a39b08695e43c83b01cfb60d1082630e2abddb34fe976e027bc34ac28fdcf"
     end
     on_arm do
-      url "https://github.com/tmknom/reco/releases/download/v0.4.4/reco_0.4.4_darwin_arm64"
-      sha256 "ffb64b76fc4c31b7c905afb5849aa3320d93ef490fa91b9aade7553403297c3a"
+      url "https://github.com/tmknom/reco/releases/download/v0.4.5/reco_0.4.5_darwin_arm64"
+      sha256 "fa5ef47edc57702b3227127bc152d4050c8667efa478e7f316808b8fc7f529e8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/tmknom/reco/releases/download/v0.4.4/reco_0.4.4_linux_amd64"
-      sha256 "25cd2565240f6349b51336d4e579a2e63a27f3854f936326651a10ae435a354e"
+      url "https://github.com/tmknom/reco/releases/download/v0.4.5/reco_0.4.5_linux_amd64"
+      sha256 "7d4af3770dda43f6d6a2497a14e7d7894bded49bb6cca061438209c21bff0684"
     end
     on_arm do
-      url "https://github.com/tmknom/reco/releases/download/v0.4.4/reco_0.4.4_linux_arm64"
-      sha256 "969166a3c41e3c96018d95588b6a6f4302b7e5f879ad1c0eabcd34dddb3c6e42"
+      url "https://github.com/tmknom/reco/releases/download/v0.4.5/reco_0.4.5_linux_arm64"
+      sha256 "2a164d74337c9b1db6633a2ee7945442a8192c4007949301aeba6440aaf09406"
     end
   end
 
